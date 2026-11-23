@@ -1,0 +1,3 @@
+Fluid-Mechanical Dissection: Tower Fan
+
+For our Fluid-Mechanical Dissection (FMD) project, our group is examining the internal components and operation of a tower fan. We disassembled the fan to better understand its design and how it generates and directs airflow. In particular, we will focus on the cylindrical blower wheel, the surrounding housing, and the inlet and outlet grilles. Through this dissection, we hope to explore how the fan's geometry influences airflow, pressure differences, and overall performance. We will use fluid mechanics principles to analyze how these components work together to move air efficiently.
