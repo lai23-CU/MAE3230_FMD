@@ -10,8 +10,8 @@ In particular, we focused on the cross-flow impeller, surrounding housing, and i
 
 ## Project Videos
 
-- [Mechanical Teardown Video](INSERT_LINK)
-- [Fluid-Mechanical Dissection Video](INSERT_LINK)
+- [Mechanical Teardown Video](https://www.youtube.com/watch?v=fBF0usqdl60)
+- [Fluid-Mechanical Dissection Video]((https://www.youtube.com/watch?v=FUiYrONr2lo))
 
 ## Team and Division of Labor
 
